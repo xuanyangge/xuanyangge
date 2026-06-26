@@ -17,6 +17,7 @@ My implementations for [Stanford CS336](https://stanford-cs336.github.io/). Each
 ### 🔧 Projects
 
 - **[Collective Communications Explainer](https://xuuuge.github.io/collective-comms-explainer/)** — an interactive visual explainer for the collective-communication primitives (all-reduce, all-gather, reduce-scatter, broadcast, …) that underpin distributed model training. &nbsp;[[source](https://github.com/xuuuge/collective-comms-explainer)]
+- **[Tensor Indexing Explainer — gather / scatter](https://xuuuge.github.io/collective-comms-explainer/gather.html)** — an interactive walk-through of `torch.gather` and `torch.scatter`: how the index redirects one axis while the other stays pinned, with a worked cross-entropy-loss example. &nbsp;[[source](https://github.com/xuuuge/collective-comms-explainer/blob/main/gather.html)]
 
 ### 📫 Reach me
 
